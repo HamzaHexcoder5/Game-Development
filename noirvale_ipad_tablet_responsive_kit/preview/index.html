@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>NOIRVALE — Responsive iPad & Tablet Home Screen</title>
+  <link rel="stylesheet" href="../theme/tokens.css" />
+  <link rel="stylesheet" href="../css/responsive_tablet_bg.css" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; user-select: none; }
+    html, body { min-height: 100%; background: #0A0B0E; color: var(--nv-text-ivory); font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif; }
+    .container {
+      position: relative; z-index: 1;
+      width: 100%; max-width: 1120px; margin: 0 auto; min-height: 100dvh;
+      display: flex; flex-direction: column; justify-content: space-between;
+      padding: calc(env(safe-area-inset-top, 14px) + 14px) 24px calc(env(safe-area-inset-bottom, 14px) + 14px);
+    }
+    .top-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .profile { display: flex; align-items: center; gap: 12px; }
+    .avatar { width: 52px; height: 52px; border-radius: 50%; border: 2px solid var(--nv-gold-main); }
+    .name { font-weight: 700; font-size: 16px; }
+    .lvl { font-size: 12px; color: var(--nv-gold-main); }
+    .right-bar { display: flex; align-items: center; gap: 10px; }
+    .pill {
+      display: flex; align-items: center; gap: 8px; padding: 6px 12px;
+      background: rgba(16, 18, 24, 0.85); border: 1px solid var(--nv-border-subtle); border-radius: 999px; font-size: 14px; font-weight: 700;
+    }
+    .pill img { width: 20px; height: 20px; }
+    .icon-btn { width: 28px; height: 28px; cursor: pointer; }
+    .hero { display: flex; flex-direction: column; align-items: center; text-align: center; margin: 22px 0 16px; }
+    .crest { width: min(52%, 340px); height: auto; }
+    .tagline { font-size: 15px; color: #E4E0D8; margin: 8px 0 14px; letter-spacing: 0.6px; }
+    .play-btn {
+      background: var(--nv-grad-gold); color: #16120A; font-weight: 800; font-size: 16px;
+      border: 1.5px solid #FFF2B8; border-radius: 12px; padding: 12px 48px; cursor: pointer;
+      box-shadow: 0 10px 26px rgba(212, 164, 70, 0.35);
+    }
+    .quick-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin: 14px 0; }
+    .q-tile {
+      background: rgba(20, 23, 30, 0.88); backdrop-filter: blur(10px);
+      border: 1px solid var(--nv-border-subtle); border-radius: 14px;
+      padding: 14px 8px; display: flex; flex-direction: column; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 600;
+    }
+    .q-tile img { width: 32px; height: 32px; }
+    .lower-grid { display: flex; flex-direction: column; gap: 16px; }
+    .sec-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; font-size: 16px; font-weight: 700; }
+    .sec-head span:last-child { color: var(--nv-gold-main); font-size: 13px; }
+    .rooms-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .room-card { background: rgba(22, 25, 33, 0.92); border: 1px solid var(--nv-border-subtle); border-radius: 14px; overflow: hidden; }
+    .room-card.popular { border-color: var(--nv-border-active); }
+    .room-card img { width: 100%; height: 96px; object-fit: cover; display: block; }
+    .room-meta { padding: 10px 12px; }
+    .room-title { font-size: 13.5px; font-weight: 700; margin-bottom: 4px; }
+    .room-sub { display: flex; justify-content: space-between; font-size: 11.5px; color: var(--nv-text-muted); }
+    .online { color: var(--nv-emerald-live); }
+    .daily-card {
+      padding: 14px 18px; border-radius: 16px;
+      background: rgba(22, 25, 33, 0.92); border: 1px solid var(--nv-border-subtle);
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .daily-card img { width: 92px; height: auto; }
+    .daily-info { flex: 1; text-align: right; }
+    .daily-info h3 { font-size: 16px; color: var(--nv-gold-main); margin-bottom: 4px; }
+    .daily-info p { font-size: 12.5px; color: var(--nv-text-muted); margin-bottom: 10px; }
+    .claim-btn {
+      background: var(--nv-grad-gold); color: #16120A; font-weight: 700; font-size: 13px;
+      border: none; border-radius: 9px; padding: 9px 22px; cursor: pointer;
+    }
+    .bottom-nav {
+      background: rgba(14, 16, 21, 0.96); border-top: 1px solid var(--nv-border-subtle); border-radius: 20px;
+      padding: 8px 16px; display: grid; grid-template-columns: repeat(5, 1fr); align-items: center; margin-top: 12px;
+    }
+    .nav-btn { background: none; border: none; color: var(--nv-text-muted); display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 11.5px; }
+    .nav-btn.active { color: var(--nv-gold-main); }
+    .nav-btn img { width: 24px; height: 24px; }
+    .nav-center img { width: 54px; height: 54px; margin-top: -14px; }
+    @media (orientation: landscape) {
+      .lower-grid { display: grid; grid-template-columns: 2fr 1fr; align-items: stretch; gap: 16px; }
+      .daily-card { height: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="nv-tablet-stage">
+    <main class="container">
+      <header class="top-bar">
+        <div class="profile">
+          <img class="avatar" src="../assets/images/avatar_hamza.png" alt="Hamza88" />
+          <div><div class="name">Hamza88</div><div class="lvl">Lv. 28</div></div>
+        </div>
+        <div class="right-bar">
+          <div class="pill"><img src="../assets/svg/icon_coin.svg" alt="" /><span>245,750</span><img src="../assets/svg/icon_plus.svg" alt="+" /></div>
+          <div class="pill"><img src="../assets/svg/icon_diamond.svg" alt="" /><span>1,250</span><img src="../assets/svg/icon_plus.svg" alt="+" /></div>
+          <img class="icon-btn" src="../assets/svg/icon_bell.svg" alt="Notifications" />
+          <img class="icon-btn" src="../assets/svg/icon_settings.svg" alt="Settings" />
+        </div>
+      </header>
+      <section class="hero">
+        <img class="crest" src="../assets/svg/noirvale_logo_crest.svg" alt="NOIRVALE" />
+        <p class="tagline">Play &bull; Strategize &bull; Win</p>
+        <button class="play-btn" type="button">&#9654; Play Now</button>
+      </section>
+      <section class="quick-row">
+        <div class="q-tile"><img src="../assets/svg/icon_tournaments.svg" alt="" /><span>Tournaments</span></div>
+        <div class="q-tile"><img src="../assets/svg/icon_rewards.svg" alt="" /><span>Rewards</span></div>
+        <div class="q-tile"><img src="../assets/svg/icon_store.svg" alt="" /><span>Store</span></div>
+        <div class="q-tile"><img src="../assets/svg/icon_friends.svg" alt="" /><span>Friends</span></div>
+        <div class="q-tile"><img src="../assets/svg/icon_leaderboard.svg" alt="" /><span>Leaderboard</span></div>
+      </section>
+      <section class="lower-grid">
+        <div>
+          <div class="sec-head"><span>Game Rooms</span><span>See All &rarr;</span></div>
+          <div class="rooms-grid">
+            <div class="room-card"><img src="../assets/images/room_beginner.png" alt="" /><div class="room-meta"><div class="room-title">Beginner Room</div><div class="room-sub"><span>1K - 5K</span><span class="online">&bull; Online</span></div></div></div>
+            <div class="room-card popular"><img src="../assets/images/room_classic.png" alt="" /><div class="room-meta"><div class="room-title">Classic Room</div><div class="room-sub"><span>5K - 50K</span><span class="online">&bull; Online</span></div></div></div>
+            <div class="room-card"><img src="../assets/images/room_pro.png" alt="" /><div class="room-meta"><div class="room-title">Pro Room</div><div class="room-sub"><span>50K - 500K</span><span class="online">&bull; Online</span></div></div></div>
+          </div>
+        </div>
+        <div class="daily-card">
+          <img src="../assets/images/gift_box_daily_rewards.png" alt="Daily Rewards" />
+          <div class="daily-info">
+            <h3>Daily Rewards</h3>
+            <p>Log in every day to claim your amazing rewards!</p>
+            <button class="claim-btn" type="button">Claim Now</button>
+          </div>
+        </div>
+      </section>
+      <nav class="bottom-nav">
+        <button class="nav-btn active"><img src="../assets/svg/nav_home_active.svg" alt="" /><span>Home</span></button>
+        <button class="nav-btn"><img src="../assets/svg/nav_games.svg" alt="" /><span>Games</span></button>
+        <button class="nav-btn nav-center"><img src="../assets/svg/nav_center_emblem.svg" alt="Play" /></button>
+        <button class="nav-btn"><img src="../assets/svg/nav_shop.svg" alt="" /><span>Shop</span></button>
+        <button class="nav-btn"><img src="../assets/svg/nav_profile.svg" alt="" /><span>Profile</span></button>
+      </nav>
+    </main>
+  </div>
+</body>
+</html>

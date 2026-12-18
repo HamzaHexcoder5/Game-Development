@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 76" fill="none">
+  <defs>
+    <linearGradient id="btnAmber" x1="130" y1="4" x2="130" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFB83D"/>
+      <stop offset="55%" stop-color="#EE9C2E"/>
+      <stop offset="100%" stop-color="#D46A16"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="6" width="252" height="66" rx="20" fill="#8C430B"/>
+  <rect x="4" y="2" width="252" height="64" rx="20" fill="url(#btnAmber)" stroke="#FFE082" stroke-width="2"/>
+</svg>

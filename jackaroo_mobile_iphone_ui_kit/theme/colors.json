@@ -1,0 +1,21 @@
+{
+  "palette_name": "Jackaroo iPad & Tablet Studio Theme",
+  "colors": {
+    "sky_top": "#C8E7E2",
+    "sky_mid": "#D6EDE5",
+    "meadow_grass": "#9FAF4C",
+    "soil_top": "#4E2B17",
+    "soil_bottom": "#371F13",
+    "ivory_card_fill": "#F4EEE0",
+    "ivory_pill_fill": "#EFEBE0",
+    "card_amber_border": "#C97D38",
+    "amber_highlight": "#FFB83D",
+    "amber_primary": "#EE9C2E",
+    "burnt_orange": "#D96215",
+    "nav_pill_bg": "#432515",
+    "nav_pill_border": "#7A5238",
+    "text_on_ivory": "#3B281B",
+    "text_on_dark": "#D5B89A",
+    "text_nav_active": "#FFB83D"
+  }
+}

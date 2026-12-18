@@ -1,0 +1,18 @@
+{
+  "brand": "NOIRVALE",
+  "colors": {
+    "obsidian_black": "#0A0B0E",
+    "deep_carbon": "#13161B",
+    "graphite_surface": "#1B1F27",
+    "slate_border": "#323842",
+    "gold_highlight": "#FFF2B8",
+    "gold_primary": "#E5C068",
+    "gold_brass": "#B98A32",
+    "gold_dark": "#7B5614",
+    "emerald_deep": "#093627",
+    "emerald_live": "#39D98A",
+    "text_ivory": "#F2EFE9",
+    "text_muted": "#9AA2AE",
+    "diamond_blue": "#5368F5"
+  }
+}

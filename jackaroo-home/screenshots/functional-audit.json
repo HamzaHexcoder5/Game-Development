@@ -1,0 +1,93 @@
+{
+ "method": "Automated click-through + screenshot capture via agent-browser on the exported web build (390x844 primary, tablet/landscape spot checks)",
+ "screens": [
+  "home",
+  "games",
+  "rooms",
+  "tournaments",
+  "leaderboards",
+  "friends",
+  "messages",
+  "chat",
+  "notifications",
+  "store",
+  "profile",
+  "rewards",
+  "achievements",
+  "settings",
+  "more-sheet"
+ ],
+ "checks": [
+  {
+   "action": "Hero background",
+   "expected": "Same navy background as overall app (no brown block), subtle gold sprinkles only, master hero art untouched",
+   "result": "pass"
+  },
+  {
+   "action": "Top header (Home)",
+   "expected": "Sticky professional header pinned on scroll (translucent navy bar + hairline + shadow)",
+   "result": "pass"
+  },
+  {
+   "action": "Home slider",
+   "expected": "Full-width slider card; images fully visible inside square rounded panel; title/sub concise; dots + auto-advance",
+   "result": "pass"
+  },
+  {
+   "action": "Daily Rewards (below slider)",
+   "expected": "Full-width classic card with floating gift, Daily Rewards title, short sub, Claim Now button; claimed state",
+   "result": "pass"
+  },
+  {
+   "action": "Tournaments section",
+   "expected": "New professional trophy/banner images (3), text trimmed (LIVE/OPEN/UPCOMING, prize, seats, action chip)",
+   "result": "pass"
+  },
+  {
+   "action": "News section",
+   "expected": "Compact: rules card (image + 1 line) and announcement card (chip no longer stretched, 1 line demo note)",
+   "result": "pass"
+  },
+  {
+   "action": "Featured cards",
+   "expected": "Wider cards, image + name + price only (sub only for In-app purchase)",
+   "result": "pass"
+  },
+  {
+   "action": "Chat + Messages background",
+   "expected": "Premium majlis image backdrop with dark translucent sheet + faint doodle pattern; messages clearly readable",
+   "result": "pass"
+  },
+  {
+   "action": "Bottom action bar",
+   "expected": "Visible on every screen with contextual active tab; center button opens More sheet everywhere",
+   "result": "pass"
+  },
+  {
+   "action": "Animations",
+   "expected": "Screen transitions, section reveal (fade+rise+scale), slider auto-advance, More sheet slide-up, gift float, press scale, hero entrance/float/wiggle",
+   "result": "pass"
+  },
+  {
+   "action": "Messages search + chat send",
+   "expected": "Search filters threads; chat appends bubble with timestamp and blue double ticks",
+   "result": "pass"
+  },
+  {
+   "action": "Leaderboards tabs (Weekly / All time / Friends)",
+   "expected": "Podium, Your position and rankings update per board",
+   "result": "pass"
+  },
+  {
+   "action": "Rewards / Achievements claim",
+   "expected": "Claim buttons add coins and update state",
+   "result": "pass"
+  },
+  {
+   "action": "Store tabs + buy",
+   "expected": "Tabs switch; countdown ticks; purchases deduct currency and mark Owned",
+   "result": "pass"
+  }
+ ],
+ "notImplementedByDesign": "Actual card/board games are not built (client demo scope). Game entry points show demo toasts or open Rooms; all purchases/registrations/currencies are simulated (labelled)."
+}

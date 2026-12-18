@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Jackaroo Home Screen — Responsive UI</title>
+  <link rel="stylesheet" href="../theme/tokens.css" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; user-select: none; }
+    html, body { height: 100%; width: 100%; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--grad-soil); overflow-x: hidden; }
+    .game-shell { position: relative; min-height: 100dvh; width: 100%; display: flex; flex-direction: column; align-items: center; background: linear-gradient(180deg, #C8E7E2 0%, #D6EDE5 42%, #4E2B17 64%, #371F13 100%); }
+    .scene-backdrop { position: absolute; inset: 0 0 auto 0; width: 100%; height: min(68dvh, 720px); background: url("../assets/images/2x/bg_scene_sky_forest@2x.png") center top / cover no-repeat; pointer-events: none; }
+    .ui-container { position: relative; z-index: 2; width: 100%; max-width: var(--max-ui-width); min-height: 100dvh; display: flex; flex-direction: column; justify-content: space-between; padding: calc(var(--safe-top) + 12px) clamp(12px, 3.5vw, 24px) calc(var(--safe-bottom) + 14px); }
+    .top-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .avatar-wrap img { width: clamp(68px, 16vw, 92px); height: auto; display: block; filter: drop-shadow(0 4px 8px rgba(0,0,0,0.22)); }
+    .currency-group { display: flex; align-items: center; gap: clamp(6px, 1.5vw, 10px); }
+    .pill-img { height: clamp(32px, 7.5vw, 42px); width: auto; cursor: pointer; filter: drop-shadow(0 3px 6px rgba(0,0,0,0.18)); }
+    .settings-img { width: clamp(34px, 8vw, 44px); height: auto; cursor: pointer; filter: drop-shadow(0 3px 6px rgba(0,0,0,0.18)); }
+    .hero-stage { display: flex; flex-direction: column; align-items: center; margin-top: auto; margin-bottom: clamp(10px, 2.5vh, 20px); }
+    .mascot { width: clamp(160px, 38vw, 240px); height: auto; margin-bottom: -18px; z-index: 1; filter: drop-shadow(0 8px 14px rgba(0,0,0,0.25)); }
+    .board { width: clamp(240px, 64vw, 370px); height: auto; z-index: 2; filter: drop-shadow(0 12px 18px rgba(0,0,0,0.4)); }
+    .play-btn { margin-top: clamp(8px, 2vh, 16px); background: none; border: none; cursor: pointer; transition: transform 0.12s ease; }
+    .play-btn:active { transform: translateY(3px) scale(0.98); }
+    .play-btn img { width: clamp(190px, 46vw, 260px); height: auto; display: block; }
+    .modes-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(8px, 2vw, 14px); width: 100%; margin-bottom: clamp(12px, 2.5vh, 20px); }
+    .mode-card { background: none; border: none; padding: 0; cursor: pointer; transition: transform 0.15s ease; }
+    .mode-card:hover { transform: translateY(-3px); }
+    .mode-card img { width: 100%; height: auto; display: block; filter: drop-shadow(0 6px 10px rgba(0,0,0,0.45)); }
+    .bottom-nav { width: 100%; background: var(--color-nav-bg); border: 1.5px solid var(--color-nav-border); border-radius: var(--radius-pill); padding: 6px 10px; display: grid; grid-template-columns: repeat(5, 1fr); align-items: center; box-shadow: 0 10px 24px rgba(0,0,0,0.5); }
+    .nav-btn { background: none; border: none; display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 6px 4px; border-radius: var(--radius-pill); color: var(--color-text-nav); font-size: clamp(10px, 2.5vw, 12px); font-weight: 600; cursor: pointer; }
+    .nav-btn.active { background: radial-gradient(circle at center, rgba(255,184,61,0.22), transparent 70%); color: var(--color-text-nav-active); }
+    .nav-btn img { width: clamp(20px, 5vw, 26px); height: clamp(20px, 5vw, 26px); }
+  </style>
+</head>
+<body>
+  <div class="game-shell">
+    <div class="scene-backdrop"></div>
+    <main class="ui-container">
+      <header class="top-bar">
+        <div class="avatar-wrap"><img src="../assets/images/2x/ui_avatar_boris_badge@2x.png" alt="Boris Level 12" /></div>
+        <div class="currency-group">
+          <img class="pill-img" src="../assets/images/2x/ui_pill_coins@2x.png" alt="59,927 Coins" />
+          <img class="pill-img" src="../assets/images/2x/ui_pill_diamonds@2x.png" alt="1,250 Diamonds" />
+          <img class="settings-img" src="../assets/images/2x/btn_settings_3d@2x.png" alt="Settings" />
+        </div>
+      </header>
+      <section class="hero-stage">
+        <img class="mascot" src="../assets/images/2x/hero_mascot_boris@2x.png" alt="Boris Mascot" />
+        <img class="board" src="../assets/images/2x/hero_jackaroo_board@2x.png" alt="Jackaroo Board" />
+        <button class="play-btn" type="button"><img src="../assets/images/2x/btn_play_now_3d@2x.png" alt="Play Now" /></button>
+      </section>
+      <section class="modes-grid" aria-label="Game Modes">
+        <button class="mode-card" type="button"><img src="../assets/images/2x/card_mode_classic@2x.png" alt="Classic" /></button>
+        <button class="mode-card" type="button"><img src="../assets/images/2x/card_mode_vip@2x.png" alt="VIP" /></button>
+        <button class="mode-card" type="button"><img src="../assets/images/2x/card_mode_private@2x.png" alt="Private" /></button>
+        <button class="mode-card" type="button"><img src="../assets/images/2x/card_mode_tournaments@2x.png" alt="Tournaments" /></button>
+      </section>
+      <nav class="bottom-nav" aria-label="Primary Navigation">
+        <button class="nav-btn active" type="button"><img src="../assets/svg/nav_home_active.svg" alt="" /><span>Home</span></button>
+        <button class="nav-btn" type="button"><img src="../assets/svg/nav_store.svg" alt="" /><span>Store</span></button>
+        <button class="nav-btn" type="button"><img src="../assets/svg/nav_friends.svg" alt="" /><span>Friends</span></button>
+        <button class="nav-btn" type="button"><img src="../assets/svg/nav_leaderboard.svg" alt="" /><span>Leaderboard</span></button>
+        <button class="nav-btn" type="button"><img src="../assets/svg/nav_profile.svg" alt="" /><span>Profile</span></button>
+      </nav>
+    </main>
+  </div>
+</body>
+</html>

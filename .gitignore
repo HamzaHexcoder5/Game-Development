@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Expo / build output
+.expo/
+.engine-build/
+web-dist/
+dist/
+build/
+*.tsbuildinfo
+expo-env.d.ts
+
+# Native generated folders
+/ios
+/android
+.kotlin/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Logs
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db

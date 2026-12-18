@@ -1,0 +1,43 @@
+{
+  "palette_name": "Jackaroo Casual Studio Theme",
+  "source": "image_1af344.jpg",
+  "colors": {
+    "background": {
+      "sky_top": "#C8E7E2",
+      "sky_mid": "#D6EDE5",
+      "sky_horizon": "#EAF4F0",
+      "meadow_grass": "#9FAF4C",
+      "foliage_moss": "#6F9B3B",
+      "soil_top": "#4E2B17",
+      "soil_bottom": "#371F13"
+    },
+    "ui_surfaces": {
+      "ivory_card_fill": "#F4EEE0",
+      "ivory_pill_fill": "#EFEBE0",
+      "ivory_border_muted": "#B7C0B6",
+      "card_amber_border": "#C97D38",
+      "nav_pill_bg": "#432515",
+      "nav_pill_border": "#7A5238",
+      "nav_active_pill": "#6A3B18"
+    },
+    "accents": {
+      "amber_highlight": "#FFB83D",
+      "amber_primary": "#EE9C2E",
+      "burnt_orange": "#D96215",
+      "amber_bevel_dark": "#8C430B",
+      "coin_gold": "#FCCC3C",
+      "diamond_blue": "#3E9ED0"
+    },
+    "character_boris": {
+      "fur_blue": "#5D8DA1",
+      "fur_sky_highlight": "#8AC0D4",
+      "belly_cream": "#C1AD88"
+    },
+    "typography": {
+      "text_on_ivory": "#3B281B",
+      "text_on_dark": "#D5B89A",
+      "text_nav_active": "#FFB83D",
+      "text_cta_white": "#FFFDF8"
+    }
+  }
+}

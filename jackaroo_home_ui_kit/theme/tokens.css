@@ -1,0 +1,39 @@
+/* Jackaroo Responsive Design Tokens (iPhone, iPad, Tablet, Android) */
+:root {
+  --color-sky-top: #C8E7E2;
+  --color-sky-mid: #D6EDE5;
+  --color-sky-horizon: #EAF4F0;
+  --color-meadow-grass: #9FAF4C;
+  --color-foliage-moss: #6F9B3B;
+  --color-soil-top: #4E2B17;
+  --color-soil-bottom: #371F13;
+  --color-ivory-card: #F4EEE0;
+  --color-ivory-pill: #EFEBE0;
+  --color-ivory-border: #B7C0B6;
+  --color-card-border: #C97D38;
+  --color-nav-bg: rgba(58, 31, 17, 0.92);
+  --color-nav-border: #7A5238;
+  --color-amber-light: #FFB83D;
+  --color-amber-main: #EE9C2E;
+  --color-burnt-orange: #D96215;
+  --color-bevel-dark: #8C430B;
+  --color-coin-gold: #FCCC3C;
+  --color-diamond-blue: #3E9ED0;
+  --color-text-dark: #3B281B;
+  --color-text-light: #FFFDF8;
+  --color-text-nav: #D5B89A;
+  --color-text-nav-active: #FFB83D;
+  --grad-sky: linear-gradient(180deg, #C8E7E2 0%, #D6EDE5 55%, #EAF4F0 100%);
+  --grad-soil: linear-gradient(180deg, #4E2B17 0%, #371F13 100%);
+  --grad-cta: linear-gradient(180deg, #FFB83D 0%, #EE9C2E 55%, #D46A16 100%);
+  --shadow-card: 0 6px 14px rgba(25, 12, 5, 0.45);
+  --shadow-cta: 0 6px 0 #8C430B, 0 12px 20px rgba(25, 12, 5, 0.5);
+  --radius-card: clamp(12px, 2.8vw, 20px);
+  --radius-pill: 9999px;
+  --safe-top: env(safe-area-inset-top, 12px);
+  --safe-bottom: env(safe-area-inset-bottom, 12px);
+  --max-ui-width: 480px;
+}
+@media (min-width: 768px) {
+  :root { --max-ui-width: 620px; }
+}

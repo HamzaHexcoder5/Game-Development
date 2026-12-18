@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Jackaroo Mobile & iPhone Home Screen</title>
+  <link rel="stylesheet" href="../theme/tokens.css" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; user-select: none; }
+    html, body {
+      height: 100%; width: 100%;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #371F13;
+      overflow-x: hidden;
+    }
+    .mobile-shell {
+      position: relative;
+      min-height: 100dvh;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      background: url("../backgrounds/mobile_9x16/bg_mobile_9x16_clean.png") center center / cover no-repeat;
+    }
+    .ui-frame {
+      width: 100%;
+      max-width: 460px;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: calc(env(safe-area-inset-top, 12px) + 12px) 14px calc(env(safe-area-inset-bottom, 12px) + 14px);
+    }
+    .top-bar { display: flex; justify-content: space-between; align-items: flex-start; }
+    .avatar { width: clamp(72px, 19vw, 92px); height: auto; }
+    .currency { display: flex; align-items: center; gap: 6px; padding-top: 8px; }
+    .pill { height: clamp(30px, 8vw, 38px); width: auto; }
+    .settings { width: clamp(32px, 8.5vw, 40px); height: auto; }
+    .hero-col { display: flex; flex-direction: column; align-items: center; margin: auto 0 10px; }
+    .mascot { width: clamp(165px, 44vw, 220px); margin-bottom: -22px; z-index: 1; }
+    .board { width: clamp(250px, 70vw, 350px); z-index: 2; }
+    .play-btn { width: clamp(190px, 50vw, 248px); margin-top: 10px; }
+    .modes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; width: 100%; margin-bottom: 12px; }
+    .modes img { width: 100%; height: auto; display: block; }
+    .nav {
+      width: 100%;
+      background: var(--color-nav-bg);
+      border: 1.5px solid var(--color-nav-border);
+      border-radius: 999px;
+      padding: 7px 10px;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+    }
+    .nav-btn {
+      background: none; border: none; color: var(--color-text-nav);
+      display: flex; flex-direction: column; align-items: center; gap: 3px;
+      font-size: 11px; font-weight: 600;
+    }
+    .nav-btn.active { color: var(--color-text-nav-active); }
+    .nav-btn img { width: 22px; height: 22px; }
+  </style>
+</head>
+<body>
+  <div class="mobile-shell">
+    <main class="ui-frame">
+      <header class="top-bar">
+        <img class="avatar" src="../assets/images/ui_avatar_boris_badge.png" alt="Boris 12" />
+        <div class="currency">
+          <img class="pill" src="../assets/images/ui_pill_coins.png" alt="59,927" />
+          <img class="pill" src="../assets/images/ui_pill_diamonds.png" alt="1,250" />
+          <img class="settings" src="../assets/images/btn_settings_3d.png" alt="Settings" />
+        </div>
+      </header>
+      <section class="hero-col">
+        <img class="mascot" src="../assets/images/hero_mascot_boris.png" alt="Boris" />
+        <img class="board" src="../assets/images/hero_jackaroo_board_with_cards.png" alt="Jackaroo Board" />
+        <img class="play-btn" src="../assets/images/btn_play_now_3d.png" alt="Play Now" />
+      </section>
+      <section class="modes">
+        <img src="../assets/images/card_mode_classic.png" alt="Classic" />
+        <img src="../assets/images/card_mode_vip.png" alt="VIP" />
+        <img src="../assets/images/card_mode_private.png" alt="Private" />
+        <img src="../assets/images/card_mode_tournaments.png" alt="Tournaments" />
+      </section>
+      <nav class="nav">
+        <button class="nav-btn active"><img src="../assets/svg/nav_home_active.svg" alt="" /><span>Home</span></button>
+        <button class="nav-btn"><img src="../assets/svg/nav_store.svg" alt="" /><span>Store</span></button>
+        <button class="nav-btn"><img src="../assets/svg/nav_friends.svg" alt="" /><span>Friends</span></button>
+        <button class="nav-btn"><img src="../assets/svg/nav_leaderboard.svg" alt="" /><span>Leaderboard</span></button>
+        <button class="nav-btn"><img src="../assets/svg/nav_profile.svg" alt="" /><span>Profile</span></button>
+      </nav>
+    </main>
+  </div>
+</body>
+</html>

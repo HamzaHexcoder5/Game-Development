@@ -1,0 +1,48 @@
+/* NOIRVALE Responsive iPad & Tablet Full-Bleed Background System */
+.nv-tablet-stage {
+  position: relative;
+  width: 100%;
+  min-height: 100dvh;
+  background-color: #0A0B0E;
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: cover;
+}
+
+/* Smooth lower obsidian fade so UI cards stay crisp without any harsh black sidebars */
+.nv-tablet-stage::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(10, 11, 14, 0.18) 0%,
+    rgba(10, 11, 14, 0.00) 24%,
+    rgba(10, 11, 14, 0.55) 54%,
+    rgba(10, 11, 14, 0.94) 76%,
+    #0A0B0E 100%
+  );
+  z-index: 0;
+}
+
+/* 1. iPad & Tablet Portrait (3:4 / 2:3) */
+@media (orientation: portrait) {
+  .nv-tablet-stage {
+    background-image: url("../backgrounds/ipad_portrait_3x4/bg_noirvale_ipad_portrait_1536x2048.png");
+  }
+}
+
+/* 2. iPad Landscape (4:3, e.g. iPad Air / Pro 12.9") */
+@media (orientation: landscape) and (max-aspect-ratio: 3/2) {
+  .nv-tablet-stage {
+    background-image: url("../backgrounds/ipad_landscape_4x3/bg_noirvale_ipad_landscape_2048x1536.png");
+  }
+}
+
+/* 3. Widescreen Tablet Landscape (16:10 / 16:9, e.g. Android Tablets, iPad Mini / Pro 11") */
+@media (orientation: landscape) and (min-aspect-ratio: 3/2) {
+  .nv-tablet-stage {
+    background-image: url("../backgrounds/tablet_widescreen_16x9/bg_noirvale_tablet_widescreen_2560x1440.png");
+  }
+}

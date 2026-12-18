@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 52" fill="none">
+  <defs>
+    <linearGradient id="shieldGrad" x1="24" y1="2" x2="24" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFB946"/>
+      <stop offset="100%" stop-color="#D46B17"/>
+    </linearGradient>
+  </defs>
+  <path d="M24 3L43 11v15c0 11.5-8.2 20-19 23C13.2 46 5 37.5 5 26V11L24 3z" fill="url(#shieldGrad)" stroke="#8F430C" stroke-width="2.5"/>
+</svg>

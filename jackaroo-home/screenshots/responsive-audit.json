@@ -1,0 +1,228 @@
+[
+ {
+  "name": "phone-320x568",
+  "w": 320,
+  "h": 568,
+  "issues": [],
+  "inheritedMasterBoxNotes": [
+   "cta overlaps board by 40.0x6.2"
+  ],
+  "horizontalOverflow": false
+ },
+ {
+  "name": "phone-375x812",
+  "w": 375,
+  "h": 812,
+  "issues": [],
+  "inheritedMasterBoxNotes": [
+   "cta overlaps board by 46.8x7.2"
+  ],
+  "horizontalOverflow": false
+ },
+ {
+  "name": "phone-390x844",
+  "w": 390,
+  "h": 844,
+  "issues": [],
+  "inheritedMasterBoxNotes": [
+   "cta overlaps board by 48.7x7.5"
+  ],
+  "horizontalOverflow": false
+ },
+ {
+  "name": "phone-430x932",
+  "w": 430,
+  "h": 932,
+  "issues": [],
+  "inheritedMasterBoxNotes": [
+   "cta overlaps board by 53.7x8.3"
+  ],
+  "horizontalOverflow": false
+ },
+ {
+  "name": "phone-landscape-844x390",
+  "w": 844,
+  "h": 390,
+  "issues": [],
+  "inheritedMasterBoxNotes": [
+   "cta overlaps board by 42.0x6.5"
+  ],
+  "horizontalOverflow": false
+ },
+ {
+  "name": "phone-landscape-667x375",
+  "w": 667,
+  "h": 375,
+  "issues": [],
+  "inheritedMasterBoxNotes": [
+   "cta overlaps board by 40.4x6.3"
+  ],
+  "horizontalOverflow": false
+ },
+ {
+  "name": "tablet-600x960",
+  "w": 600,
+  "h": 960,
+  "issues": [],
+  "inheritedMasterBoxNotes": [
+   "cta overlaps cards by 76.8x2.7",
+   "cta overlaps board by 75.0x11.6"
+  ],
+  "horizontalOverflow": false
+ },
+ {
+  "name": "tablet-768x1024",
+  "w": 768,
+  "h": 1024,
+  "issues": [],
+  "inheritedMasterBoxNotes": [
+   "cta overlaps cards by 98.3x3.4",
+   "cta overlaps board by 96.0x14.9"
+  ],
+  "horizontalOverflow": false
+ },
+ {
+  "name": "tablet-800x1280",
+  "w": 800,
+  "h": 1280,
+  "issues": [],
+  "inheritedMasterBoxNotes": [
+   "cta overlaps cards by 102.4x3.5",
+   "cta overlaps board by 100.0x15.4"
+  ],
+  "horizontalOverflow": false
+ },
+ {
+  "name": "tablet-834x1194",
+  "w": 834,
+  "h": 1194,
+  "issues": [],
+  "inheritedMasterBoxNotes": [
+   "cta overlaps cards by 106.7x3.7",
+   "cta overlaps board by 104.2x16.1"
+  ],
+  "horizontalOverflow": false
+ },
+ {
+  "name": "tablet-960x600",
+  "w": 960,
+  "h": 600,
+  "issues": [],
+  "inheritedMasterBoxNotes": [
+   "outside hero: cards,board"
+  ],
+  "horizontalOverflow": false
+ },
+ {
+  "name": "tablet-1024x768",
+  "w": 1024,
+  "h": 768,
+  "issues": [],
+  "inheritedMasterBoxNotes": [
+   "outside hero: cards,board"
+  ],
+  "horizontalOverflow": false
+ },
+ {
+  "name": "tablet-1280x800",
+  "w": 1280,
+  "h": 800,
+  "issues": [],
+  "inheritedMasterBoxNotes": [
+   "outside hero: cards,board"
+  ],
+  "horizontalOverflow": false
+ },
+ {
+  "name": "tablet-1180x820",
+  "w": 1180,
+  "h": 820,
+  "issues": [],
+  "inheritedMasterBoxNotes": [
+   "outside hero: cards,board"
+  ],
+  "horizontalOverflow": false
+ },
+ {
+  "name": "tablet-1194x834",
+  "w": 1194,
+  "h": 834,
+  "issues": [],
+  "inheritedMasterBoxNotes": [
+   "outside hero: cards,board"
+  ],
+  "horizontalOverflow": false
+ },
+ {
+  "name": "tablet-1366x1024",
+  "w": 1366,
+  "h": 1024,
+  "issues": [],
+  "inheritedMasterBoxNotes": [
+   "outside hero: cards,board"
+  ],
+  "horizontalOverflow": false
+ },
+ {
+  "name": "device-galaxy-s25-360x800",
+  "w": 360,
+  "h": 800,
+  "issues": [],
+  "inheritedMasterBoxNotes": [
+   "cta overlaps board by 45.0x6.9"
+  ],
+  "horizontalOverflow": false
+ },
+ {
+  "name": "device-iphone-15-393x852",
+  "w": 393,
+  "h": 852,
+  "issues": [],
+  "inheritedMasterBoxNotes": [
+   "cta overlaps board by 49.1x7.6"
+  ],
+  "horizontalOverflow": false
+ },
+ {
+  "name": "device-iphone-16-pro-402x874",
+  "w": 402,
+  "h": 874,
+  "issues": [],
+  "inheritedMasterBoxNotes": [
+   "cta overlaps board by 50.2x7.8"
+  ],
+  "horizontalOverflow": false
+ },
+ {
+  "name": "device-pixel-9-412x923",
+  "w": 412,
+  "h": 923,
+  "issues": [],
+  "inheritedMasterBoxNotes": [
+   "cta overlaps board by 51.5x8.0"
+  ],
+  "horizontalOverflow": false
+ },
+ {
+  "name": "device-ipad-820x1180",
+  "w": 820,
+  "h": 1180,
+  "issues": [],
+  "inheritedMasterBoxNotes": [
+   "cta overlaps cards by 105.0x3.7",
+   "cta overlaps board by 102.5x15.9"
+  ],
+  "horizontalOverflow": false
+ },
+ {
+  "name": "device-ipad-pro-1024x1366",
+  "w": 1024,
+  "h": 1366,
+  "issues": [],
+  "inheritedMasterBoxNotes": [
+   "cta overlaps cards by 131.1x4.6",
+   "cta overlaps board by 128.0x19.8"
+  ],
+  "horizontalOverflow": false
+ }
+]

@@ -1,0 +1,14 @@
+:root {
+  --nv-bg-obsidian: #0A0B0E;
+  --nv-surface-carbon: rgba(20, 23, 30, 0.86);
+  --nv-surface-card: rgba(26, 29, 38, 0.90);
+  --nv-border-subtle: rgba(229, 192, 104, 0.24);
+  --nv-border-active: rgba(229, 192, 104, 0.72);
+  --nv-gold-light: #FFF2B8;
+  --nv-gold-main: #E5C068;
+  --nv-gold-dark: #9A6E20;
+  --nv-emerald-live: #39D98A;
+  --nv-text-ivory: #F2EFE9;
+  --nv-text-muted: #9AA2AE;
+  --nv-grad-gold: linear-gradient(180deg, #F5DA8B 0%, #D4A446 55%, #9B6F20 100%);
+}

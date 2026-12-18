@@ -1,0 +1,13 @@
+:root {
+  --color-sky-top: #C8E7E2;
+  --color-soil-top: #4E2B17;
+  --color-soil-bottom: #371F13;
+  --color-ivory-card: #F4EEE0;
+  --color-card-border: #C97D38;
+  --color-nav-bg: rgba(58, 31, 17, 0.92);
+  --color-nav-border: #7A5238;
+  --color-text-nav: #D5B89A;
+  --color-text-nav-active: #FFB83D;
+  --safe-top: env(safe-area-inset-top, 16px);
+  --safe-bottom: env(safe-area-inset-bottom, 16px);
+}
